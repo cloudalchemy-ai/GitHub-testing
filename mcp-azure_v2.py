@@ -1,3 +1,4 @@
+# A Code to test the Azure MCP server with a simple agent that responds to user queries. The agent will maintain a conversation history and use the last three exchanges to generate responses.
 import os
 import asyncio
 from agents import Agent, Runner
